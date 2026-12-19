@@ -19,3 +19,6 @@ Copy uses "focused on" rather than "specialist" (Mass. R. Prof. C. 7.2(c)), name
 
 ## Hosting
 Works on GitHub Pages, Netlify, or Cloudflare Pages as-is.
+
+## Design direction (v2)
+Mid-century modern Boston with Frank Lloyd Wright / Prairie-style touches: earthy palette (Cherokee red, ochre, sage, walnut), strong horizontal rules, art-glass bands. The hero poster and portrait placeholder are inline SVG drawn for this site. Animations use GSAP + ScrollTrigger in `main.js`, play once, and are skipped for visitors who prefer reduced motion.
