@@ -67,24 +67,13 @@ if (window.gsap) {
         });
       });
 
-      // Practice cards
-      gsap.from(".card", {
-        y: 50, autoAlpha: 0, duration: 0.9, ease: "power3.out",
-        stagger: { each: 0.08, grid: "auto", from: "start" },
-        scrollTrigger: { trigger: ".cards", start: "top 80%" },
+      // Notable matters
+      gsap.utils.toArray(".matters").forEach((list) => {
+        gsap.from(list.querySelectorAll(".matter"), {
+          y: 30, autoAlpha: 0, duration: 0.8, ease: "power3.out", stagger: 0.08,
+          scrollTrigger: { trigger: list, start: "top 85%" },
+        });
       });
-
-      // Principles
-      gsap.from(".principles li", {
-        x: 40, autoAlpha: 0, duration: 0.9, stagger: 0.15, ease: "power3.out",
-        scrollTrigger: { trigger: ".principles", start: "top 80%" },
-      });
-
-      // Process: the line draws once, then each step settles in
-      gsap.timeline({ scrollTrigger: { trigger: ".steps", start: "top 80%" }, defaults: { ease: "power3.out" } })
-        .fromTo(".steps-line span", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.inOut" })
-        .from(".step-dot", { scale: 0, stagger: 0.25, duration: 0.5, ease: "back.out(2)" }, 0.1)
-        .from(".step > :not(.step-dot)", { y: 24, autoAlpha: 0, stagger: 0.06, duration: 0.7 }, 0.2);
 
       // Statement: words settle in once
       gsap.from(".statement-text .w", {
