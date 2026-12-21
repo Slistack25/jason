@@ -1,5 +1,7 @@
 # Curtin Litigation website
 
+**New here? Read [HANDOFF.md](HANDOFF.md)** for a plain-English guide: placeholders, approvals, advertising rules and how to publish.
+
 A single-page static landing page for Curtin Litigation (commercial real estate litigation, Boston, MA): notable trials and lease matters, a short bio, and contact. Plain HTML and CSS, no build step.
 
 ## Run locally
