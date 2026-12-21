@@ -1,0 +1,20 @@
+/* Curtin Litigation brand colors and fonts (v1.0, Dec 2026) */
+:root {
+  /* Core */
+  --cl-paper:  #f3ebdc; /* Back Bay Paper: main background */
+  --cl-walnut: #2a2320; /* Walnut: text, lines, dark bands */
+  --cl-sage:   #5f7155; /* Prairie Sage: brand color, buttons (large text only on Paper) */
+  --cl-ochre:  #c9973f; /* Harbor Ochre: highlights, CTAs (never small text on Paper) */
+  --cl-red:    #a8432f; /* Cherokee Red: signature accent */
+  /* Supporting */
+  --cl-linen:     #fbf6ec;
+  --cl-sandstone: #d8c9ad;
+  --cl-slate:     #5d6662;
+  --cl-river:     #4b5a43;
+  --cl-mist:      #9aa88a; /* illustration only */
+  --cl-brass:     #8c7a4b; /* illustration only */
+  --cl-blush:     #d9b28c; /* illustration only */
+  /* Type */
+  --cl-font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --cl-font-body: "Jost", "Futura", "Century Gothic", system-ui, sans-serif;
+}
