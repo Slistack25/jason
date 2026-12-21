@@ -1,7 +1,16 @@
 {
   "brand": "Curtin Litigation",
-  "version": "1.0",
+  "version": "1.1",
+  "main_color": "#0F1720",
   "colors": [
+    {
+      "name": "Harbor Night",
+      "hex": "#0F1720",
+      "rgb": "15 23 32",
+      "cmyk": "53 28 0 87",
+      "group": "core",
+      "use": "Main color: logo, text, dark fields"
+    },
     {
       "name": "Back Bay Paper",
       "hex": "#F3EBDC",
@@ -11,28 +20,20 @@
       "use": "Main background"
     },
     {
-      "name": "Walnut",
-      "hex": "#2A2320",
-      "rgb": "42 35 32",
-      "cmyk": "0 17 24 84",
+      "name": "Charles Blue",
+      "hex": "#3E5A73",
+      "rgb": "62 90 115",
+      "cmyk": "46 22 0 55",
       "group": "core",
-      "use": "Text, lines, dark bands"
+      "use": "Support: links, buttons"
     },
     {
-      "name": "Prairie Sage",
-      "hex": "#5F7155",
-      "rgb": "95 113 85",
-      "cmyk": "16 0 25 56",
-      "group": "core",
-      "use": "Brand color, buttons"
-    },
-    {
-      "name": "Harbor Ochre",
+      "name": "Golden Dome",
       "hex": "#C9973F",
       "rgb": "201 151 63",
       "cmyk": "0 25 69 21",
       "group": "core",
-      "use": "Highlights, calls to action"
+      "use": "Highlights on dark"
     },
     {
       "name": "Cherokee Red",
@@ -59,34 +60,34 @@
       "use": "Hairlines, borders"
     },
     {
-      "name": "Slate",
-      "hex": "#5D6662",
-      "rgb": "93 102 98",
-      "cmyk": "9 0 4 60",
+      "name": "Fog",
+      "hex": "#56616B",
+      "rgb": "86 97 107",
+      "cmyk": "20 9 0 58",
       "group": "supporting",
       "use": "Secondary text"
     },
     {
-      "name": "River Green",
-      "hex": "#4B5A43",
-      "rgb": "75 90 67",
-      "cmyk": "17 0 26 65",
+      "name": "Atlantic",
+      "hex": "#1E2C3A",
+      "rgb": "30 44 58",
+      "cmyk": "48 24 0 77",
       "group": "supporting",
-      "use": "Deep fields, water"
+      "use": "Panels on Night, water"
     },
     {
-      "name": "Hancock Mist",
-      "hex": "#9AA88A",
-      "rgb": "154 168 138",
-      "cmyk": "8 0 18 34",
-      "group": "illustration",
-      "use": "Illustration only"
+      "name": "Harbor Mist",
+      "hex": "#8FA3B3",
+      "rgb": "143 163 179",
+      "cmyk": "20 9 0 30",
+      "group": "supporting",
+      "use": "Illustration, text on Night"
     },
     {
-      "name": "Olive Brass",
-      "hex": "#8C7A4B",
-      "rgb": "140 122 75",
-      "cmyk": "0 13 46 45",
+      "name": "Prairie Sage",
+      "hex": "#5F7155",
+      "rgb": "95 113 85",
+      "cmyk": "16 0 25 56",
       "group": "illustration",
       "use": "Illustration only"
     },
