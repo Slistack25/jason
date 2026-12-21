@@ -300,3 +300,10 @@ p { margin: 0 0 1em; }
 .matters-note { max-width: 46em; margin-top: 26px; }
 .section-head .muted { margin-top: .6em; }
 @media (max-width: 720px) { .matter { grid-template-columns: 1fr; gap: 10px; padding: 22px 0; } }
+
+/* Paralegal profile */
+.person { display: grid; grid-template-columns: 200px 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; max-width: 960px; }
+.avatar { aspect-ratio: 1; background: var(--accent); display: grid; place-items: center; box-shadow: 14px 14px 0 var(--gold); }
+.avatar span { font-family: var(--font-display); font-style: italic; font-size: 4rem; color: var(--bg); }
+.person .facts { margin-top: 1.6em; }
+@media (max-width: 720px) { .person { grid-template-columns: 1fr; } .avatar { max-width: 160px; } }

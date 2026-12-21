@@ -87,6 +87,12 @@ if (window.gsap) {
         scrollTrigger: { trigger: ".about", start: "top 75%" },
       });
 
+      // Paralegal profile
+      gsap.from(".person > *", {
+        y: 30, autoAlpha: 0, duration: 0.9, stagger: 0.12, ease: "power3.out",
+        scrollTrigger: { trigger: ".person", start: "top 85%" },
+      });
+
       // Contact form fields
       gsap.from(".form > *", {
         y: 24, autoAlpha: 0, stagger: 0.07, duration: 0.7, ease: "power2.out",
