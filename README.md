@@ -20,5 +20,5 @@ Copy uses "focused on" rather than "specialist" (Mass. R. Prof. C. 7.2(c)), name
 ## Hosting
 Works on GitHub Pages, Netlify, or Cloudflare Pages as-is.
 
-## Design direction (v2)
-Mid-century modern Boston with Frank Lloyd Wright / Prairie-style touches: earthy palette (Cherokee red, ochre, sage, walnut), strong horizontal rules, art-glass bands. The hero poster and portrait placeholder are inline SVG drawn for this site. Animations use GSAP + ScrollTrigger in `main.js`, play once, and are skipped for visitors who prefer reduced motion.
+## Design direction (v3)
+Mid-century modern Boston with Frank Lloyd Wright / Prairie-style touches: strong horizontal rules, art-glass bands, flat SVG skyline. Colors are Jason's pick from the color chooser: lavender white `#F6F4F8`, sage white `#E8EBE3`, plum black `#12061F`, dusty violet `#645676`, olive `#6C7C4D`, pale sage `#C5D0B2`. Jason is red-green color blind, so the site avoids red and brown, keeps text contrast high, and never relies on color alone. Olive text uses a darker `--olive-text` so it passes contrast. Animations use GSAP + ScrollTrigger in `main.js`, play once, and are skipped for visitors who prefer reduced motion.
