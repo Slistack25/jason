@@ -1,0 +1,15 @@
+CURTIN LITIGATION COLOR PALETTE (v1.1)
+CMYK values are converted from screen color: ask the printer for a proof and Pantone match.
+
+Harbor Night    #0F1720   RGB 15 23 32      CMYK 53 28 0 87   Main color: logo, text, dark fields
+Back Bay Paper  #F3EBDC   RGB 243 235 220   CMYK 0 3 9 5      Main background
+Charles Blue    #3E5A73   RGB 62 90 115     CMYK 46 22 0 55   Support: links, buttons
+Golden Dome     #C9973F   RGB 201 151 63    CMYK 0 25 69 21   Highlights on dark
+Cherokee Red    #A8432F   RGB 168 67 47     CMYK 0 60 72 34   Signature accent
+Linen           #FBF6EC   RGB 251 246 236   CMYK 0 2 6 2      Cards, alternate sections
+Sandstone       #D8C9AD   RGB 216 201 173   CMYK 0 7 20 15    Hairlines, borders
+Fog             #56616B   RGB 86 97 107     CMYK 20 9 0 58    Secondary text
+Atlantic        #1E2C3A   RGB 30 44 58      CMYK 48 24 0 77   Panels on Night, water
+Harbor Mist     #8FA3B3   RGB 143 163 179   CMYK 20 9 0 30    Illustration, text on Night
+Prairie Sage    #5F7155   RGB 95 113 85     CMYK 16 0 25 56   Illustration only
+Brick Blush     #D9B28C   RGB 217 178 140   CMYK 0 18 35 15   Illustration only

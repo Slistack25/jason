@@ -1,0 +1,111 @@
+{
+  "brand": "Curtin Litigation",
+  "version": "1.1",
+  "main_color": "#0F1720",
+  "colors": [
+    {
+      "name": "Harbor Night",
+      "hex": "#0F1720",
+      "rgb": "15 23 32",
+      "cmyk": "53 28 0 87",
+      "group": "core",
+      "use": "Main color: logo, text, dark fields"
+    },
+    {
+      "name": "Back Bay Paper",
+      "hex": "#F3EBDC",
+      "rgb": "243 235 220",
+      "cmyk": "0 3 9 5",
+      "group": "core",
+      "use": "Main background"
+    },
+    {
+      "name": "Charles Blue",
+      "hex": "#3E5A73",
+      "rgb": "62 90 115",
+      "cmyk": "46 22 0 55",
+      "group": "core",
+      "use": "Support: links, buttons"
+    },
+    {
+      "name": "Golden Dome",
+      "hex": "#C9973F",
+      "rgb": "201 151 63",
+      "cmyk": "0 25 69 21",
+      "group": "core",
+      "use": "Highlights on dark"
+    },
+    {
+      "name": "Cherokee Red",
+      "hex": "#A8432F",
+      "rgb": "168 67 47",
+      "cmyk": "0 60 72 34",
+      "group": "core",
+      "use": "Signature accent"
+    },
+    {
+      "name": "Linen",
+      "hex": "#FBF6EC",
+      "rgb": "251 246 236",
+      "cmyk": "0 2 6 2",
+      "group": "supporting",
+      "use": "Cards, alternate sections"
+    },
+    {
+      "name": "Sandstone",
+      "hex": "#D8C9AD",
+      "rgb": "216 201 173",
+      "cmyk": "0 7 20 15",
+      "group": "supporting",
+      "use": "Hairlines, borders"
+    },
+    {
+      "name": "Fog",
+      "hex": "#56616B",
+      "rgb": "86 97 107",
+      "cmyk": "20 9 0 58",
+      "group": "supporting",
+      "use": "Secondary text"
+    },
+    {
+      "name": "Atlantic",
+      "hex": "#1E2C3A",
+      "rgb": "30 44 58",
+      "cmyk": "48 24 0 77",
+      "group": "supporting",
+      "use": "Panels on Night, water"
+    },
+    {
+      "name": "Harbor Mist",
+      "hex": "#8FA3B3",
+      "rgb": "143 163 179",
+      "cmyk": "20 9 0 30",
+      "group": "supporting",
+      "use": "Illustration, text on Night"
+    },
+    {
+      "name": "Prairie Sage",
+      "hex": "#5F7155",
+      "rgb": "95 113 85",
+      "cmyk": "16 0 25 56",
+      "group": "illustration",
+      "use": "Illustration only"
+    },
+    {
+      "name": "Brick Blush",
+      "hex": "#D9B28C",
+      "rgb": "217 178 140",
+      "cmyk": "0 18 35 15",
+      "group": "illustration",
+      "use": "Illustration only"
+    }
+  ],
+  "fonts": {
+    "display": "Fraunces (Google Fonts)",
+    "body": "Jost (Google Fonts)",
+    "office_fallback": {
+      "display": "Georgia",
+      "body": "Century Gothic or Arial"
+    }
+  }
+}
